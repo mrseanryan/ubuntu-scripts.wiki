@@ -30,3 +30,15 @@ https://medium.com/@sebagomez/installing-the-docker-client-on-ubuntus-windows-su
 
 Also has another way of installing docker, that could avoid issue with hard-coding `docker-compose` version ?
 
+### references
+
+#### similar project
+
+https://github.com/snwh/ubuntu-post-install
+
+#### preseeding Ubuntu install
+
+https://www.google.com/url?sa=t&source=web&rct=j&url=https://help.ubuntu.com/lts/installation-guide/example-preseed.txt&ved=2ahUKEwjgkInxks7fAhVFYlAKHcXOCTMQFjADegQIChAB&usg=AOvVaw2hMxoDlC6bBQNpChX_ySHd
+
+#### Terraform or Ansible or puppet or chef
+
