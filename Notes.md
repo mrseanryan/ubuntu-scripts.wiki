@@ -5,9 +5,12 @@
 ### Config of the Ubuntu Hyper-V VM on Windows
 
 - Created 'manually' not using the Quick option, so can configure hard drive size
+    - Network Adapter: `Default Switch`
+    - [after VM created] `Secure Boot disabled` (so Ubuntu ISO can boot)
 
 - memory:
     - 10 Gb so docker containers in Ubuntu don't cause VM to freeze up
+        - (maybe less memory would work, but 4 Gb also froze)
     - dynamic memory OFF as tends to grow too much
 
 - CPU:
@@ -15,6 +18,7 @@
 
 - Hard drive:
     - 20 Gb in size
+    - Hosted on SSD
 
 ### Article about using the docker on the HOST machine
 
