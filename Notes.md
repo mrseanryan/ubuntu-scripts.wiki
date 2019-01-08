@@ -42,7 +42,7 @@ sudo systemctl enable xrdp
 1. connect using Xorg session
 
 - Make sure you’re not already logged on to the Ubuntu desktop… best thing is to restart and don’t logon
-- If you try Xorg session and it quickly disconnect… select the X11rdp from the drop-down list.. it will hang and not fully logon… close the session and try the Xorg session again… that time it will work… but keep prompting you to authenticate (about 'color')… you can cancel the prompt windows…
+- If you try Xorg session and it quickly disconnect… select the X11rdp from the drop-down list.. it will hang and not fully logon… close the session and try the Xorg session again… that time it will work… but keep prompting you to authenticate (prompt: 'Authentication is required to create a color managed device')… you can cancel the prompt windows…
 - Restart again if step two doesn’t work right away.
 
 https://websiteforstudents.com/connect-to-ubuntu-16-04-17-10-18-04-desktop-via-remote-desktop-connection-rdp-with-xrdp/
