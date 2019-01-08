@@ -22,7 +22,32 @@
     - large site and containers: 20 Gb in size
     - Hosted on SSD
 
-### Stackoverflow about setting up a VNC server so can RDP from Windows (or Unix)
+### Getting Fullscreen on Windows 10
+
+#### [worked] RDP into Ubuntu running xrdp
+
+summary:
+
+1. Install xrdp
+```
+sudo apt install xrdp
+sudo systemctl enable xrdp
+```
+2. logout (or reboot)
+1. do NOT login again
+1. Windows box: run mstsc
+1. Type in the IP address
+1. Connect
+1. enter Ubuntu user credentials
+1. connect using Xorg session
+
+- Make sure you’re not already logged on to the Ubuntu desktop… best thing is to restart and don’t logon
+- If you try Xorg session and it quickly disconnect… select the X11rdp from the drop-down list.. it will hang and not fully logon… close the session and try the Xorg session again… that time it will work… but keep prompting you to authenticate (about 'color')… you can cancel the prompt windows…
+- Restart again if step two doesn’t work right away.
+
+https://websiteforstudents.com/connect-to-ubuntu-16-04-17-10-18-04-desktop-via-remote-desktop-connection-rdp-with-xrdp/
+
+#### [failed] Stackoverflow about setting up a VNC server so can RDP from Windows (or Unix)
 
 https://askubuntu.com/questions/234856/unable-to-do-remote-desktop-using-xrdp
 
