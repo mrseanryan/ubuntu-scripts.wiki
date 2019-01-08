@@ -22,6 +22,10 @@
     - large site and containers: 20 Gb in size
     - Hosted on SSD
 
+### Stackoverflow about setting up a VNC server so can RDP from Windows (or Unix)
+
+https://askubuntu.com/questions/234856/unable-to-do-remote-desktop-using-xrdp
+
 ### Article about using the docker on the HOST machine
 
 (I could not get this to connect)
