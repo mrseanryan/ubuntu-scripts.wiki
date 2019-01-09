@@ -44,6 +44,8 @@ A - Make sure you’re not already logged on to the Ubuntu desktop… best thing
 B - If you try Xorg session and it quickly disconnect… select the X11rdp from the drop-down list.. it will hang and not fully logon… close the session and try the Xorg session again… that time it will work… but keep prompting you to authenticate (prompt: _Authentication is required to create a color managed device_)… you can cancel the prompt windows…
 C - Restart again if step B doesn’t work right away.
 
+note: With RDP, copy-paste is possible
+
 https://websiteforstudents.com/connect-to-ubuntu-16-04-17-10-18-04-desktop-via-remote-desktop-connection-rdp-with-xrdp/
 
 #### [failed] Stackoverflow about setting up a VNC server so can RDP from Windows (or Unix)
