@@ -7,7 +7,7 @@
 - Created 'manually' not using the Quick option, so can configure hard drive size
     - Network Adapter: `Default Switch`
     - [after VM created] `Secure Boot disabled` (so Ubuntu ISO can boot)
-
+    - NOT log in automatically as that could block RDP from connecting successfully (only 1 terminal session at a time)
 - memory:
     - basic VM: 3 Gb seems enough
     - with large site and containers: 14 Gb so docker containers in Ubuntu don't cause VM to freeze up
