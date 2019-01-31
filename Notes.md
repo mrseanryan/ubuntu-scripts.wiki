@@ -72,5 +72,4 @@ https://github.com/snwh/ubuntu-post-install
 
 https://www.google.com/url?sa=t&source=web&rct=j&url=https://help.ubuntu.com/lts/installation-guide/example-preseed.txt&ved=2ahUKEwjgkInxks7fAhVFYlAKHcXOCTMQFjADegQIChAB&usg=AOvVaw2hMxoDlC6bBQNpChX_ySHd
 
-#### Terraform or Ansible or puppet or chef
 
