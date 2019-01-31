@@ -10,4 +10,4 @@
 
 * [ ] make an alt version (sub folder?) that uses Ansible
 
-note: Terraform really for setting up multiple nodes.
+note: Terraform really for provisioning multiple nodes.
