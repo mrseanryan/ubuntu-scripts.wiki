@@ -16,6 +16,7 @@
 
 - CPU:
     - set 4 virtual processors (50% of the physical cores)
+    - reserve the 50% of CPU by setting `Processor | Virtual machine reserve (percentage)` to `100`
 
 - Hard drive:
     - basic VM: 10 Gb is fine (5 Gb free)
