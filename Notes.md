@@ -20,7 +20,7 @@
 
 - Hard drive:
     - basic VM: 10 Gb is fine (5 Gb free)
-    - large site and containers: 40 Gb in size (20 Gb was not enough long-term)
+    - large site and containers: 40 Gb or 60 Gb in size (20 Gb was not enough long-term)
     - Hosted on SSD
 
 ### Getting Fullscreen on Windows 10
